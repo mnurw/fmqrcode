@@ -8,7 +8,7 @@ function App() {
   return (
     <>
       <main>
-        <img src={qrcode}></img>
+        <img src={qrcode} alt="QRCode to access frontendmentor.io"></img>
         <div>
           <p className="header">
             Improve your front-end skills by building projects.
