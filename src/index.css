@@ -1,0 +1,46 @@
+* {
+  font-family: Outfit;
+  background-color: #d5e1ef;
+}
+
+main {
+  position: relative;
+  background: white;
+  height: 499px;
+  width: 320px;
+  margin: 0 auto;
+  padding: 20px;
+  resize: both;
+  overflow: auto;
+}
+
+main img {
+  height: 288px;
+  width: 288px;
+}
+
+main div {
+  background: white;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 0 30px;
+  margin: 0;
+}
+
+main p {
+  background: white;
+}
+
+.header {
+  font-family: Outfit;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.description {
+  font-family: Outfit;
+  font-weight: 400;
+  font-size: 15px;
+  color: #68778d;
+}
